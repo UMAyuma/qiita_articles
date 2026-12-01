@@ -2,11 +2,11 @@
 title: 2026-events
 tags:
   - AdventCalendar
-  - セキュリティ
+  - Security
   - 勉強会
 private: true
-updated_at: ''
-id: null
+updated_at: '2026-12-01T12:32:01+09:00'
+id: 87e4002554e4e868a912
 organization_url_name: null
 slide: false
 ignorePublish: false

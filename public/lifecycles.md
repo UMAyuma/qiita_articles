@@ -3,12 +3,12 @@ title: 色々なライフサイクル
 tags:
   - AdventCalendar
   - ソフトウェア開発
-  - セキュリティ
-  - SDLC
+  - Security
+  - sdlc
   - ライフサイクル
 private: true
-updated_at: ''
-id: null
+updated_at: '2026-12-01T12:32:02+09:00'
+id: af8c21eec36cf1560ea4
 organization_url_name: null
 slide: false
 ignorePublish: false
