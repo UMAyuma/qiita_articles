@@ -1,8 +1,10 @@
 ---
 title: 2026-events
 tags:
-  - ''
-private: false
+  - AdventCalendar
+  - セキュリティ
+  - 勉強会
+private: true
 updated_at: ''
 id: null
 organization_url_name: null
@@ -12,7 +14,7 @@ posting_campaign_uuid: null
 agreed_posting_campaign_term: false
 ---
 
-本記事は[いちぴろ・エクスプローラのAdvent Calendar2026](https://qiita.com/advent-calendar/2026/ichipiro-explorer)の2025年12月06日の記事です。
+本記事は[いちぴろ・エクスプローラのAdvent Calendar2026](https://qiita.com/advent-calendar/2026/ichipiro-explorer)の2026年12月6日の記事です。
 
 # はじめに
 
