@@ -1,11 +1,11 @@
 ---
-title: 2026年上京して1年間で参加したイベント集
+title: 2026年に上京して参加した技術イベント集
 tags:
   - AdventCalendar
   - Security
   - 勉強会
-private: true
-updated_at: '2026-12-01T12:32:01+09:00'
+private: false
+updated_at: '2026-12-07T00:26:59+09:00'
 id: 87e4002554e4e868a912
 organization_url_name: null
 slide: false
