@@ -1,5 +1,5 @@
 ---
-title: 2026-events
+title: 2026年上京して1年間で参加したイベント集
 tags:
   - AdventCalendar
   - Security
